@@ -1,0 +1,23 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            "name": "C#: Day01_HelloWorld [Day01_HelloWorld]",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "C:\\Sung\\EX\\01_Console\\Day01_HelloWorld\\Day01_HelloWorld.csproj",
+            "launchConfigurationId": "Day01_HelloWorld"
+        },
+        {
+            "name": "C#: Day02_VariablesAndInput [Day02_VariablesAndInput]",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "C:\\Sung\\EX\\01_Console\\Day02_VariablesAndInput\\Day02_VariablesAndInput.csproj",
+            "launchConfigurationId": "Day02_VariablesAndInput"
+        },
+    ]
+}
