@@ -12,3 +12,4 @@ C:\Sung\EX\01_Console\Day01_HelloWorld\obj\Debug\net10.0\refint\Day01_HelloWorld
 C:\Sung\EX\01_Console\Day01_HelloWorld\obj\Debug\net10.0\Day01_HelloWorld.pdb
 C:\Sung\EX\01_Console\Day01_HelloWorld\obj\Debug\net10.0\Day01_HelloWorld.genruntimeconfig.cache
 C:\Sung\EX\01_Console\Day01_HelloWorld\obj\Debug\net10.0\ref\Day01_HelloWorld.dll
+C:\Sung\EX\01_Console\Day01_HelloWorld\obj\Debug\net10.0\Day01_HelloWorld.sourcelink.json
